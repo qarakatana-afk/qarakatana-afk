@@ -1,4 +1,5 @@
 # Que Armendariz
+
 Building AI workflow systems and governance patterns.
 
 AI Systems | Workflow Automation | Governance Patterns
@@ -7,11 +8,11 @@ I design practical governance frameworks and workflow patterns that make AI syst
 
 ## Current Focus
 
-• AI workflow governance  
-• Automation system design  
-• Human-AI decision support  
-• AI reliability patterns  
-• Cognitive governance for AI interaction  
+- AI workflow governance  
+- Automation system design  
+- Human-AI decision support  
+- AI reliability patterns  
+- Cognitive governance for AI interaction  
 
 ## Projects
 
@@ -26,19 +27,19 @@ A platform focused on transforming websites into mobile applications while apply
 
 ## Technical Interests
 
-• AI systems design  
-• Workflow reliability  
-• Automation architecture  
-• Failure handling patterns  
-• Human-in-the-loop systems  
-• Decision support systems  
+- AI systems design  
+- Workflow reliability  
+- Automation architecture  
+- Failure handling patterns  
+- Human-in-the-loop systems  
+- Decision support systems  
 
 ## Currently Building
 
-• AI governance frameworks  
-• AI workflow patterns  
-• Automation reliability patterns  
-• Cohabra AI workflow platform  
+- AI governance frameworks  
+- AI workflow patterns  
+- Automation reliability patterns  
+- Cohabra AI workflow platform  
 
 ## Philosophy
 
@@ -53,20 +54,20 @@ Working toward AI systems / workflow automation engineering roles focused on bui
 
 I am particularly interested in the intersection of:
 
-• Reliability engineering principles applied to AI
-• Behavioral governance instead of prompt tricks
-• Decision quality over output novelty
-• Operational AI over experimental AI
+- Reliability engineering principles applied to AI  
+- Behavioral governance instead of prompt tricks  
+- Decision quality over output novelty  
+- Operational AI over experimental AI  
 
 ## Key Concepts I Work With
 
-• Governance
-• Idempotency
-• Workflow reliability
-• Decision support 
-• Automation Safety
+- Governance  
+- Idempotency  
+- Workflow reliability  
+- Decision support  
+- Automation safety  
 
 ---
 
-QaraKatana AI
+QaraKatana AI  
 AI Systems & Workflow Governance
